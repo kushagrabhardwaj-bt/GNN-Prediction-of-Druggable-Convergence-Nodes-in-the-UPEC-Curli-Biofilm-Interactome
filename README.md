@@ -63,6 +63,4 @@ At a high-confidence interaction cutoff (`combined_score >= 0.700`), the core UP
 
 - **Author:** Kushagra Bhardwaj (`2023451987`) — B.Tech Biotechnology, Sharda School of Bioscience and Technology, Sharda University, Greater Noida  
 - **Supervisor:** Dr. Sunita Sharma, Assistant Professor, Department of Biotechnology, Sharda University  
-- **GitHub:** [@kush021104](https://github.com/kush021104)
-
-```
+- **GitHub:** [@kush021104](https://github.com/kushagrabhardwaj-bt)
